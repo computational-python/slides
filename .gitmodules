@@ -13,3 +13,9 @@
 [submodule "classes"]
 	path = classes
 	url = git@github.com:computational-python/classes
+[submodule "iterators"]
+	path = iterators
+	url = https://github.com/computational-python/iterators
+[submodule "decorators"]
+	path = decorators
+	url = https://github.com/computational-python/decorators
