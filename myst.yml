@@ -17,6 +17,8 @@ project:
     - file: classes/talk.md
     - file: iterators/talk.md
     - file: decorators/talk.md
+    - file: numpy/talk.md
+
   # To autogenerate a Table of Contents, run "jupyter book init --write-toc"
 site:
   template: book-theme

@@ -19,3 +19,6 @@
 [submodule "decorators"]
 	path = decorators
 	url = https://github.com/computational-python/decorators
+[submodule "numpy"]
+	path = numpy
+	url = https://github.com/computational-python/numpy
