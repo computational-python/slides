@@ -22,3 +22,6 @@
 [submodule "numpy"]
 	path = numpy
 	url = https://github.com/computational-python/numpy
+[submodule "pandas"]
+	path = pandas
+	url = https://github.com/computational-python/pandas
