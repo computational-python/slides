@@ -19,6 +19,7 @@ project:
     - file: decorators/talk.md
     - file: numpy/talk.md
     - file: pandas/talk.md
+    - file: parallel/talk.md
 
   # To autogenerate a Table of Contents, run "jupyter book init --write-toc"
 site:

@@ -25,3 +25,6 @@
 [submodule "pandas"]
 	path = pandas
 	url = https://github.com/computational-python/pandas
+[submodule "parallel"]
+	path = parallel
+	url = https://github.com/computational-python/parallel
